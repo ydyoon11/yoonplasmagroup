@@ -1,6 +1,6 @@
 ---
 title: "The Enablement and suppression of Asymmetric Magnetic Reconnection"
-authors: "Subham Ghosh, Thomas Earle Moore, and Young Dae Yoon"
+authors: "S. Ghosh, T. E. Moore, Y. D. Yoon"
 journal: "manuscript submitted"
 status: submitted
 year: 2026
