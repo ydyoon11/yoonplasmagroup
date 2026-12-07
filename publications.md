@@ -19,7 +19,7 @@ permalink: /publications/
     <h2 class="pub-year">Submitted</h2>
     <ul class="pub-list">
       {% for pub in submitted %}
-        {% include publication-item.html pub=pub %}
+        {% include publication-item.html pub=pub show_year=false %}
       {% endfor %}
     </ul>
   </section>
