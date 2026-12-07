@@ -1,6 +1,7 @@
 ---
 name: "Hye Lin Kang"
-role: "Alumni"
-title: "PhD Student · POSTECH"
+role: "Postdoc"
+title: "Postdoctoral Researcher"
+subcaption: "visiting from POSTECH"
 order: 4
 ---

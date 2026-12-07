@@ -6,6 +6,10 @@
   {% endif %}
   <div class="team-info">
     <h4 class="team-name">{{ include.member.name }}</h4>
+    {% assign subcaption = include.member.subcaption | strip %}
+    {% if subcaption != '' %}
+      <p class="team-subcaption">{{ subcaption | escape }}</p>
+    {% endif %}
     <div class="team-links">
       {% if include.member.email %}<a href="mailto:{{ include.member.email }}">email</a>{% endif %}
       {% if include.member.website %}<a href="{{ include.member.website }}">website</a>{% endif %}
