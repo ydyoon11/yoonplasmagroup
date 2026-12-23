@@ -1,5 +1,5 @@
 ---
-title: "MHD equilibrium changes via 3D reconnection induced by beam-driven turbulence"
+title: "Kinetic turbulence drives MHD equilibrium change via 3D reconnection"
 authors: "J. Y. Park, Y. D. Yoon, Y.-S. Hwang"
 journal: "Nature"
 volume: "644"
